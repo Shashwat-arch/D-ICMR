@@ -1,0 +1,34 @@
+[
+  {
+    "dataset": "cora",
+    "rho": 0.0,
+    "lam": 0.0,
+    "seed": 0,
+    "modularity_birch": 0.7989362674408604,
+    "nmi_birch": 0.5014735134448374,
+    "conductance_birch": 0.09522060413495856,
+    "f1_birch": 0.44659596475586805,
+    "num_clusters_birch": 14,
+    "modularity_merged": 0.7989362674408604,
+    "nmi_merged": 0.5014735134448374,
+    "conductance_merged": 0.09522060413495856,
+    "f1_merged": 0.4452829509312345,
+    "num_clusters_merged": 14
+  },
+  {
+    "dataset": "cora",
+    "rho": 0.0,
+    "lam": 0.0,
+    "seed": 1,
+    "modularity_birch": 0.8040028776674711,
+    "nmi_birch": 0.513403706609942,
+    "conductance_birch": 0.08663678067399154,
+    "f1_birch": 0.4556532765336384,
+    "num_clusters_birch": 17,
+    "modularity_merged": 0.8040028776674711,
+    "nmi_merged": 0.513403706609942,
+    "conductance_merged": 0.08663678067399154,
+    "f1_merged": 0.45467309700149344,
+    "num_clusters_merged": 17
+  }
+]
